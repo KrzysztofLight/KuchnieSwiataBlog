@@ -47,6 +47,7 @@
     "tailwindcss": "^3.4.14"
   },
   "overrides": {
-    "tar": "8.0.0"
+    "tar": "8.0.0",
+    "form-data": ">=4.0.4"
   }
 }
