@@ -45,5 +45,8 @@
   },
   "devDependencies": {
     "tailwindcss": "^3.4.14"
+  },
+  "overrides": {
+    "tar": "8.0.0"
   }
 }
